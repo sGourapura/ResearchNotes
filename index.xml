@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Research Notes</title>
+      <link>https://sgourapura.github.io/ResearchNotes</link>
+      <description>Last 10 notes on Research Notes</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Tag Index</title>
+    <link>https://sgourapura.github.io/ResearchNotes/tags/</link>
+    <guid>https://sgourapura.github.io/ResearchNotes/tags/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 07 Dec 2026 16:27:57 GMT</pubDate>
+  </item><item>
+    <title>SPIDER</title>
+    <link>https://sgourapura.github.io/ResearchNotes/spider/</link>
+    <guid>https://sgourapura.github.io/ResearchNotes/spider/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 07 Dec 2026 16:27:42 GMT</pubDate>
+  </item><item>
+    <title>Research Notes</title>
+    <link>https://sgourapura.github.io/ResearchNotes/</link>
+    <guid>https://sgourapura.github.io/ResearchNotes/</guid>
+    <description><![CDATA[ Welcome to my research wiki! Search using ctrl/cmd + K, or explore the graph. If changes were made recently, refresh with cmd + shift + R. ]]></description>
+    <pubDate>Mon, 07 Dec 2026 16:27:42 GMT</pubDate>
+  </item><item>
+    <title>Other Work</title>
+    <link>https://sgourapura.github.io/ResearchNotes/other/</link>
+    <guid>https://sgourapura.github.io/ResearchNotes/other/</guid>
+    <description><![CDATA[ Miscallaneous work that doesn’t have a home elsewhere. ]]></description>
+    <pubDate>Mon, 07 Dec 2026 16:27:40 GMT</pubDate>
+  </item><item>
+    <title>COMAP</title>
+    <link>https://sgourapura.github.io/ResearchNotes/comap/</link>
+    <guid>https://sgourapura.github.io/ResearchNotes/comap/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 07 Dec 2026 16:27:40 GMT</pubDate>
+  </item><item>
+    <title>Horizon Mapmaking</title>
+    <link>https://sgourapura.github.io/ResearchNotes/comap/2026-12-07-horizon-mapmaking</link>
+    <guid>https://sgourapura.github.io/ResearchNotes/comap/2026-12-07-horizon-mapmaking</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Current Map PCA Deep Dive</title>
+    <link>https://sgourapura.github.io/ResearchNotes/comap/2026-12-06-map-pca-deep-dive</link>
+    <guid>https://sgourapura.github.io/ResearchNotes/comap/2026-12-06-map-pca-deep-dive</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Fix Gain Sampling</title>
+    <link>https://sgourapura.github.io/ResearchNotes/spider/2026-10-29-fix-gain-sampling</link>
+    <guid>https://sgourapura.github.io/ResearchNotes/spider/2026-10-29-fix-gain-sampling</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Merging in HFI</title>
+    <link>https://sgourapura.github.io/ResearchNotes/spider/2026-10-26-merging-hfi</link>
+    <guid>https://sgourapura.github.io/ResearchNotes/spider/2026-10-26-merging-hfi</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>L2 data correlation with AZ &amp; dAZ</title>
+    <link>https://sgourapura.github.io/ResearchNotes/comap/2026-10-21-l2-corr-with-az-daz</link>
+    <guid>https://sgourapura.github.io/ResearchNotes/comap/2026-10-21-l2-corr-with-az-daz</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
